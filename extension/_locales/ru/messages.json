@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Минималистичный генератор паролей"
+  },
+  "extensionDescription": {
+    "message": "Генератор случайных паролей: создавайте и копируйте надёжные пароли. Без сети, входа и доступа к страницам; гибкие правила."
+  },
+  "actionTitle": {
+    "message": "Создать пароль"
+  },
+  "popupTitle": {
+    "message": "Генератор паролей"
+  },
+  "generatedPassword": {
+    "message": "Созданный пароль"
+  },
+  "viewHistory": {
+    "message": "Открыть временную историю"
+  },
+  "manageExtension": {
+    "message": "Управление расширением"
+  },
+  "regenerate": {
+    "message": "Создать новый пароль"
+  },
+  "copyPassword": {
+    "message": "Копировать пароль"
+  },
+  "passwordLength": {
+    "message": "Длина пароля"
+  },
+  "decreaseLength": {
+    "message": "Уменьшить длину"
+  },
+  "increaseLength": {
+    "message": "Увеличить длину"
+  },
+  "characterTypes": {
+    "message": "Типы символов"
+  },
+  "characterCounts": {
+    "message": "Количество символов"
+  },
+  "minimumNumbers": {
+    "message": "Цифры ≥"
+  },
+  "minimumSymbols": {
+    "message": "Символы ≥"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "temporaryHistory": {
+    "message": "История"
+  },
+  "clearAll": {
+    "message": "Очистить всё"
+  },
+  "historyRetentionNotice": {
+    "message": "Записи доступны около 5 минут и очищаются при следующем запуске расширения, а также в конце сеанса."
+  },
+  "historyConsentTitle": {
+    "message": "Включить временную историю?"
+  },
+  "historyConsentBody": {
+    "message": "После включения созданные или скопированные пароли сохраняются в локальном сеансе браузера примерно на 5 минут."
+  },
+  "historyConsentCancel": {
+    "message": "Не сейчас"
+  },
+  "historyConsentEnable": {
+    "message": "Согласиться"
+  },
+  "disableHistory": {
+    "message": "Отключить"
+  },
+  "weakLengthWarning": {
+    "message": "Для обычного использования выберите более длинный пароль"
+  },
+  "temporaryLengthWarning": {
+    "message": "Рекомендуется для PIN-кода или временного использования"
+  },
+  "noHistory": {
+    "message": "История пуста"
+  },
+  "uppercaseLetters": {
+    "message": "Прописные буквы"
+  },
+  "lowercaseLetters": {
+    "message": "Строчные буквы"
+  },
+  "numbers": {
+    "message": "Цифры"
+  },
+  "symbols": {
+    "message": "Символы"
+  },
+  "requiredCharacter": {
+    "message": "Обяз. символ"
+  },
+  "invalidRequiredCharacter": {
+    "message": "Допускается только один видимый символ"
+  },
+  "enabled": {
+    "message": "Вкл"
+  },
+  "disabled": {
+    "message": "Выкл"
+  },
+  "selectCharacterType": {
+    "message": "Выберите тип"
+  },
+  "historyFailed": {
+    "message": "История недоступна"
+  },
+  "clearItem": {
+    "message": "Удалить"
+  },
+  "copied": {
+    "message": "Скопировано"
+  },
+  "refreshed": {
+    "message": "Обновлено"
+  },
+  "openManagementFailed": {
+    "message": "Не удалось открыть страницу управления"
+  },
+  "copyFailed": {
+    "message": "Ошибка копирования"
+  }
+}

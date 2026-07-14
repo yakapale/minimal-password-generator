@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "미니멀 비밀번호 생성기"
+  },
+  "extensionDescription": {
+    "message": "미니멀 무작위 비밀번호 생성기: 강력한 비밀번호를 한 번에 생성하고 복사하세요. 네트워크, 로그인, 페이지 접근 없이 규칙과 필수 문자를 설정합니다."
+  },
+  "actionTitle": {
+    "message": "비밀번호 생성"
+  },
+  "popupTitle": {
+    "message": "비밀번호 생성기"
+  },
+  "generatedPassword": {
+    "message": "생성된 비밀번호"
+  },
+  "viewHistory": {
+    "message": "임시 기록 보기"
+  },
+  "manageExtension": {
+    "message": "확장 관리"
+  },
+  "regenerate": {
+    "message": "새 비밀번호 생성"
+  },
+  "copyPassword": {
+    "message": "비밀번호 복사"
+  },
+  "passwordLength": {
+    "message": "비밀번호 길이"
+  },
+  "decreaseLength": {
+    "message": "길이 줄이기"
+  },
+  "increaseLength": {
+    "message": "길이 늘리기"
+  },
+  "characterTypes": {
+    "message": "문자 유형"
+  },
+  "characterCounts": {
+    "message": "문자 개수"
+  },
+  "minimumNumbers": {
+    "message": "숫자 ≥"
+  },
+  "minimumSymbols": {
+    "message": "기호 ≥"
+  },
+  "back": {
+    "message": "뒤로"
+  },
+  "temporaryHistory": {
+    "message": "임시 기록"
+  },
+  "clearAll": {
+    "message": "모두 지우기"
+  },
+  "historyRetentionNotice": {
+    "message": "기록은 약 5분간 표시되며 확장 프로그램을 다음에 실행할 때와 세션 종료 시 정리됩니다."
+  },
+  "historyConsentTitle": {
+    "message": "임시 기록을 켤까요?"
+  },
+  "historyConsentBody": {
+    "message": "켜면 생성하거나 복사한 비밀번호가 로컬 브라우저 세션에 약 5분간 임시 저장됩니다."
+  },
+  "historyConsentCancel": {
+    "message": "나중에"
+  },
+  "historyConsentEnable": {
+    "message": "동의하고 켜기"
+  },
+  "disableHistory": {
+    "message": "기록 끄기"
+  },
+  "weakLengthWarning": {
+    "message": "일반 용도에는 더 긴 비밀번호를 권장"
+  },
+  "temporaryLengthWarning": {
+    "message": "PIN 또는 임시 용도로 권장"
+  },
+  "noHistory": {
+    "message": "기록 없음"
+  },
+  "uppercaseLetters": {
+    "message": "대문자"
+  },
+  "lowercaseLetters": {
+    "message": "소문자"
+  },
+  "numbers": {
+    "message": "숫자"
+  },
+  "symbols": {
+    "message": "기호"
+  },
+  "requiredCharacter": {
+    "message": "필수 문자"
+  },
+  "invalidRequiredCharacter": {
+    "message": "표시 가능한 한 문자만 허용"
+  },
+  "enabled": {
+    "message": "켜짐"
+  },
+  "disabled": {
+    "message": "꺼짐"
+  },
+  "selectCharacterType": {
+    "message": "문자 유형 선택"
+  },
+  "historyFailed": {
+    "message": "기록을 사용할 수 없음"
+  },
+  "clearItem": {
+    "message": "지우기"
+  },
+  "copied": {
+    "message": "복사됨"
+  },
+  "refreshed": {
+    "message": "새로 생성됨"
+  },
+  "openManagementFailed": {
+    "message": "관리 페이지 열기 실패"
+  },
+  "copyFailed": {
+    "message": "복사 실패"
+  }
+}

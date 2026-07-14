@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Generador de contraseñas minimalista"
+  },
+  "extensionDescription": {
+    "message": "Generador de contraseñas: crea y copia claves seguras. Sin red, inicio de sesión ni acceso a páginas; reglas personalizables."
+  },
+  "actionTitle": {
+    "message": "Generar contraseña"
+  },
+  "popupTitle": {
+    "message": "Generador de contraseñas"
+  },
+  "generatedPassword": {
+    "message": "Contraseña generada"
+  },
+  "viewHistory": {
+    "message": "Ver historial temporal"
+  },
+  "manageExtension": {
+    "message": "Gestionar extensión"
+  },
+  "regenerate": {
+    "message": "Generar otra contraseña"
+  },
+  "copyPassword": {
+    "message": "Copiar contraseña"
+  },
+  "passwordLength": {
+    "message": "Longitud"
+  },
+  "decreaseLength": {
+    "message": "Reducir longitud"
+  },
+  "increaseLength": {
+    "message": "Aumentar longitud"
+  },
+  "characterTypes": {
+    "message": "Tipos de caracteres"
+  },
+  "characterCounts": {
+    "message": "Cantidad de caracteres"
+  },
+  "minimumNumbers": {
+    "message": "Números ≥"
+  },
+  "minimumSymbols": {
+    "message": "Símbolos ≥"
+  },
+  "back": {
+    "message": "Atrás"
+  },
+  "temporaryHistory": {
+    "message": "Historial"
+  },
+  "clearAll": {
+    "message": "Borrar todo"
+  },
+  "historyRetentionNotice": {
+    "message": "Los registros pueden verse unos 5 minutos y se limpian al volver a ejecutar la extensión; también al finalizar la sesión."
+  },
+  "historyConsentTitle": {
+    "message": "¿Activar el historial temporal?"
+  },
+  "historyConsentBody": {
+    "message": "Al activarlo, las contraseñas generadas o copiadas se guardan unos 5 minutos en la sesión local del navegador."
+  },
+  "historyConsentCancel": {
+    "message": "Ahora no"
+  },
+  "historyConsentEnable": {
+    "message": "Aceptar y activar"
+  },
+  "disableHistory": {
+    "message": "Desactivar"
+  },
+  "weakLengthWarning": {
+    "message": "Usa una contraseña más larga para uso general"
+  },
+  "temporaryLengthWarning": {
+    "message": "Recomendado para PIN o uso temporal"
+  },
+  "noHistory": {
+    "message": "Sin historial"
+  },
+  "uppercaseLetters": {
+    "message": "Mayúsculas"
+  },
+  "lowercaseLetters": {
+    "message": "Minúsculas"
+  },
+  "numbers": {
+    "message": "Números"
+  },
+  "symbols": {
+    "message": "Símbolos"
+  },
+  "requiredCharacter": {
+    "message": "Carácter fijo"
+  },
+  "invalidRequiredCharacter": {
+    "message": "Solo se permite un carácter visible"
+  },
+  "enabled": {
+    "message": "Sí"
+  },
+  "disabled": {
+    "message": "No"
+  },
+  "selectCharacterType": {
+    "message": "Elige un tipo"
+  },
+  "historyFailed": {
+    "message": "Historial no disponible"
+  },
+  "clearItem": {
+    "message": "Borrar"
+  },
+  "copied": {
+    "message": "Copiada"
+  },
+  "refreshed": {
+    "message": "Actualizada"
+  },
+  "openManagementFailed": {
+    "message": "No se pudo abrir la gestión"
+  },
+  "copyFailed": {
+    "message": "Error al copiar"
+  }
+}

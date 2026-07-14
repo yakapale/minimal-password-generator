@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "极简密码生成器"
+  },
+  "extensionDescription": {
+    "message": "极简随机密码生成器：一键生成、复制强密码；不联网、不登录、不读取网页，支持自定义规则与指定必含字符。"
+  },
+  "actionTitle": {
+    "message": "生成密码"
+  },
+  "popupTitle": {
+    "message": "密码生成器"
+  },
+  "generatedPassword": {
+    "message": "生成的密码"
+  },
+  "viewHistory": {
+    "message": "查看临时历史"
+  },
+  "manageExtension": {
+    "message": "管理扩展"
+  },
+  "regenerate": {
+    "message": "重新生成密码"
+  },
+  "copyPassword": {
+    "message": "复制密码"
+  },
+  "passwordLength": {
+    "message": "密码长度"
+  },
+  "decreaseLength": {
+    "message": "密码长度减一"
+  },
+  "increaseLength": {
+    "message": "密码长度加一"
+  },
+  "characterTypes": {
+    "message": "字符类型"
+  },
+  "characterCounts": {
+    "message": "字符数量"
+  },
+  "minimumNumbers": {
+    "message": "数字至少"
+  },
+  "minimumSymbols": {
+    "message": "符号至少"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "temporaryHistory": {
+    "message": "临时历史"
+  },
+  "clearAll": {
+    "message": "清除全部"
+  },
+  "historyRetentionNotice": {
+    "message": "记录可查看约 5 分钟；到期后会在扩展下次运行时清理，会话结束时也会清除。"
+  },
+  "historyConsentTitle": {
+    "message": "开启临时历史？"
+  },
+  "historyConsentBody": {
+    "message": "开启后，点击刷新或复制时，密码将在本地浏览器会话中暂存约 5 分钟。"
+  },
+  "historyConsentCancel": {
+    "message": "暂不开启"
+  },
+  "historyConsentEnable": {
+    "message": "同意并开启"
+  },
+  "disableHistory": {
+    "message": "关闭历史"
+  },
+  "weakLengthWarning": {
+    "message": "通用场景建议使用更长密码"
+  },
+  "temporaryLengthWarning": {
+    "message": "建议用于 PIN 或临时用途"
+  },
+  "noHistory": {
+    "message": "暂无历史记录"
+  },
+  "uppercaseLetters": {
+    "message": "大写字母"
+  },
+  "lowercaseLetters": {
+    "message": "小写字母"
+  },
+  "numbers": {
+    "message": "数字字符"
+  },
+  "symbols": {
+    "message": "特殊符号"
+  },
+  "requiredCharacter": {
+    "message": "必含字符"
+  },
+  "invalidRequiredCharacter": {
+    "message": "仅支持单个可见字符"
+  },
+  "enabled": {
+    "message": "已开启"
+  },
+  "disabled": {
+    "message": "已关闭"
+  },
+  "selectCharacterType": {
+    "message": "请选择字符"
+  },
+  "historyFailed": {
+    "message": "历史记录失败"
+  },
+  "clearItem": {
+    "message": "清除"
+  },
+  "copied": {
+    "message": "已复制"
+  },
+  "refreshed": {
+    "message": "已刷新"
+  },
+  "openManagementFailed": {
+    "message": "无法打开管理页"
+  },
+  "copyFailed": {
+    "message": "复制失败"
+  }
+}

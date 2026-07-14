@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Minimalistischer Passwortgenerator"
+  },
+  "extensionDescription": {
+    "message": "Zufallspasswort-Generator: starke Passwörter erstellen und kopieren. Ohne Netzwerk, Anmeldung oder Seitenzugriff; Regeln anpassbar."
+  },
+  "actionTitle": {
+    "message": "Passwort erzeugen"
+  },
+  "popupTitle": {
+    "message": "Passwortgenerator"
+  },
+  "generatedPassword": {
+    "message": "Erzeugtes Passwort"
+  },
+  "viewHistory": {
+    "message": "Temporären Verlauf anzeigen"
+  },
+  "manageExtension": {
+    "message": "Erweiterung verwalten"
+  },
+  "regenerate": {
+    "message": "Neues Passwort erzeugen"
+  },
+  "copyPassword": {
+    "message": "Passwort kopieren"
+  },
+  "passwordLength": {
+    "message": "Passwortlänge"
+  },
+  "decreaseLength": {
+    "message": "Passwortlänge verringern"
+  },
+  "increaseLength": {
+    "message": "Passwortlänge erhöhen"
+  },
+  "characterTypes": {
+    "message": "Zeichentypen"
+  },
+  "characterCounts": {
+    "message": "Zeichenanzahl"
+  },
+  "minimumNumbers": {
+    "message": "Zahlen ≥"
+  },
+  "minimumSymbols": {
+    "message": "Zeichen ≥"
+  },
+  "back": {
+    "message": "Zurück"
+  },
+  "temporaryHistory": {
+    "message": "Verlauf"
+  },
+  "clearAll": {
+    "message": "Alle löschen"
+  },
+  "historyRetentionNotice": {
+    "message": "Einträge sind etwa 5 Minuten sichtbar und werden beim nächsten Start der Erweiterung sowie am Sitzungsende bereinigt."
+  },
+  "historyConsentTitle": {
+    "message": "Temporären Verlauf aktivieren?"
+  },
+  "historyConsentBody": {
+    "message": "Nach der Aktivierung werden erzeugte oder kopierte Passwörter etwa 5 Minuten in der lokalen Browsersitzung gespeichert."
+  },
+  "historyConsentCancel": {
+    "message": "Nicht jetzt"
+  },
+  "historyConsentEnable": {
+    "message": "Zustimmen"
+  },
+  "disableHistory": {
+    "message": "Verlauf aus"
+  },
+  "weakLengthWarning": {
+    "message": "Für allgemeine Nutzung ein längeres Passwort wählen"
+  },
+  "temporaryLengthWarning": {
+    "message": "Empfohlen für PINs oder temporäre Nutzung"
+  },
+  "noHistory": {
+    "message": "Noch kein Verlauf"
+  },
+  "uppercaseLetters": {
+    "message": "Großbuchstaben"
+  },
+  "lowercaseLetters": {
+    "message": "Kleinbuchstaben"
+  },
+  "numbers": {
+    "message": "Zahlen"
+  },
+  "symbols": {
+    "message": "Sonderzeichen"
+  },
+  "requiredCharacter": {
+    "message": "Pflichtzeichen"
+  },
+  "invalidRequiredCharacter": {
+    "message": "Nur ein sichtbares Zeichen ist erlaubt"
+  },
+  "enabled": {
+    "message": "An"
+  },
+  "disabled": {
+    "message": "Aus"
+  },
+  "selectCharacterType": {
+    "message": "Typ auswählen"
+  },
+  "historyFailed": {
+    "message": "Verlauf nicht verfügbar"
+  },
+  "clearItem": {
+    "message": "Löschen"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "refreshed": {
+    "message": "Aktualisiert"
+  },
+  "openManagementFailed": {
+    "message": "Verwaltungsseite konnte nicht geöffnet werden"
+  },
+  "copyFailed": {
+    "message": "Kopieren fehlgeschlagen"
+  }
+}

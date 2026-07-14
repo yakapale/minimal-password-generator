@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "極簡密碼產生器"
+  },
+  "extensionDescription": {
+    "message": "極簡隨機密碼生成器：一鍵產生、複製高強度密碼；不連網、不登入、不讀取網頁，支援自訂規則與指定必含字元。"
+  },
+  "actionTitle": {
+    "message": "產生密碼"
+  },
+  "popupTitle": {
+    "message": "密碼產生器"
+  },
+  "generatedPassword": {
+    "message": "產生的密碼"
+  },
+  "viewHistory": {
+    "message": "查看臨時歷史"
+  },
+  "manageExtension": {
+    "message": "管理擴充功能"
+  },
+  "regenerate": {
+    "message": "重新產生密碼"
+  },
+  "copyPassword": {
+    "message": "複製密碼"
+  },
+  "passwordLength": {
+    "message": "密碼長度"
+  },
+  "decreaseLength": {
+    "message": "密碼長度減一"
+  },
+  "increaseLength": {
+    "message": "密碼長度加一"
+  },
+  "characterTypes": {
+    "message": "字元類型"
+  },
+  "characterCounts": {
+    "message": "字元數量"
+  },
+  "minimumNumbers": {
+    "message": "數字至少"
+  },
+  "minimumSymbols": {
+    "message": "符號至少"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "temporaryHistory": {
+    "message": "臨時歷史"
+  },
+  "clearAll": {
+    "message": "全部清除"
+  },
+  "historyRetentionNotice": {
+    "message": "記錄可查看約 5 分鐘；到期後會在擴充功能下次執行時清理，工作階段結束時也會清除。"
+  },
+  "historyConsentTitle": {
+    "message": "開啟臨時歷史？"
+  },
+  "historyConsentBody": {
+    "message": "開啟後，點擊重新產生或複製時，密碼會在本機瀏覽器工作階段暫存約 5 分鐘。"
+  },
+  "historyConsentCancel": {
+    "message": "暫不開啟"
+  },
+  "historyConsentEnable": {
+    "message": "同意並開啟"
+  },
+  "disableHistory": {
+    "message": "關閉歷史"
+  },
+  "weakLengthWarning": {
+    "message": "一般用途建議使用更長密碼"
+  },
+  "temporaryLengthWarning": {
+    "message": "建議用於 PIN 或臨時用途"
+  },
+  "noHistory": {
+    "message": "暫無歷史記錄"
+  },
+  "uppercaseLetters": {
+    "message": "大寫字母"
+  },
+  "lowercaseLetters": {
+    "message": "小寫字母"
+  },
+  "numbers": {
+    "message": "數字字元"
+  },
+  "symbols": {
+    "message": "特殊符號"
+  },
+  "requiredCharacter": {
+    "message": "必含字元"
+  },
+  "invalidRequiredCharacter": {
+    "message": "僅支援單一可見字元"
+  },
+  "enabled": {
+    "message": "已開啟"
+  },
+  "disabled": {
+    "message": "已關閉"
+  },
+  "selectCharacterType": {
+    "message": "請選擇字元"
+  },
+  "historyFailed": {
+    "message": "歷史記錄失敗"
+  },
+  "clearItem": {
+    "message": "清除"
+  },
+  "copied": {
+    "message": "已複製"
+  },
+  "refreshed": {
+    "message": "已重新產生"
+  },
+  "openManagementFailed": {
+    "message": "無法開啟管理頁"
+  },
+  "copyFailed": {
+    "message": "複製失敗"
+  }
+}

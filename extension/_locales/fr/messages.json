@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Générateur de mots de passe minimaliste"
+  },
+  "extensionDescription": {
+    "message": "Générateur de mots de passe : créez et copiez des mots de passe robustes. Sans réseau ni connexion ; règles personnalisables."
+  },
+  "actionTitle": {
+    "message": "Générer un mot de passe"
+  },
+  "popupTitle": {
+    "message": "Générateur de mots de passe"
+  },
+  "generatedPassword": {
+    "message": "Mot de passe généré"
+  },
+  "viewHistory": {
+    "message": "Voir l’historique temporaire"
+  },
+  "manageExtension": {
+    "message": "Gérer l’extension"
+  },
+  "regenerate": {
+    "message": "Générer un nouveau mot de passe"
+  },
+  "copyPassword": {
+    "message": "Copier le mot de passe"
+  },
+  "passwordLength": {
+    "message": "Longueur"
+  },
+  "decreaseLength": {
+    "message": "Réduire la longueur"
+  },
+  "increaseLength": {
+    "message": "Augmenter la longueur"
+  },
+  "characterTypes": {
+    "message": "Types de caractères"
+  },
+  "characterCounts": {
+    "message": "Nombre de caractères"
+  },
+  "minimumNumbers": {
+    "message": "Chiffres ≥"
+  },
+  "minimumSymbols": {
+    "message": "Symboles ≥"
+  },
+  "back": {
+    "message": "Retour"
+  },
+  "temporaryHistory": {
+    "message": "Historique"
+  },
+  "clearAll": {
+    "message": "Tout effacer"
+  },
+  "historyRetentionNotice": {
+    "message": "Les entrées restent visibles environ 5 minutes et sont nettoyées au prochain lancement de l’extension ainsi qu’à la fin de la session."
+  },
+  "historyConsentTitle": {
+    "message": "Activer l’historique temporaire ?"
+  },
+  "historyConsentBody": {
+    "message": "Une fois activé, les mots de passe générés ou copiés restent environ 5 minutes dans la session locale du navigateur."
+  },
+  "historyConsentCancel": {
+    "message": "Pas maintenant"
+  },
+  "historyConsentEnable": {
+    "message": "Accepter et activer"
+  },
+  "disableHistory": {
+    "message": "Désactiver"
+  },
+  "weakLengthWarning": {
+    "message": "Utilisez un mot de passe plus long pour un usage général"
+  },
+  "temporaryLengthWarning": {
+    "message": "Recommandé pour les PIN ou usages temporaires"
+  },
+  "noHistory": {
+    "message": "Aucun historique"
+  },
+  "uppercaseLetters": {
+    "message": "Majuscules"
+  },
+  "lowercaseLetters": {
+    "message": "Minuscules"
+  },
+  "numbers": {
+    "message": "Chiffres"
+  },
+  "symbols": {
+    "message": "Symboles"
+  },
+  "requiredCharacter": {
+    "message": "Caractère requis"
+  },
+  "invalidRequiredCharacter": {
+    "message": "Un seul caractère visible est autorisé"
+  },
+  "enabled": {
+    "message": "Oui"
+  },
+  "disabled": {
+    "message": "Non"
+  },
+  "selectCharacterType": {
+    "message": "Choisissez un type"
+  },
+  "historyFailed": {
+    "message": "Historique indisponible"
+  },
+  "clearItem": {
+    "message": "Effacer"
+  },
+  "copied": {
+    "message": "Copié"
+  },
+  "refreshed": {
+    "message": "Actualisé"
+  },
+  "openManagementFailed": {
+    "message": "Impossible d’ouvrir la gestion"
+  },
+  "copyFailed": {
+    "message": "Échec de la copie"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+.next/
+.vinext/
+.wrangler/
+.npm-cache/
+coverage/
+
+# Local configuration and credentials
+.env*
+*.pem
+# Generated release packages
+*.zip
+*.tar.gz
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.log

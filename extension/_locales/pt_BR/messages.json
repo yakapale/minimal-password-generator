@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Gerador de senhas minimalista"
+  },
+  "extensionDescription": {
+    "message": "Gerador de senhas aleatórias minimalista: crie e copie senhas fortes. Sem rede, login ou acesso a páginas; regras personalizáveis."
+  },
+  "actionTitle": {
+    "message": "Gerar senha"
+  },
+  "popupTitle": {
+    "message": "Gerador de senhas"
+  },
+  "generatedPassword": {
+    "message": "Senha gerada"
+  },
+  "viewHistory": {
+    "message": "Ver histórico temporário"
+  },
+  "manageExtension": {
+    "message": "Gerenciar extensão"
+  },
+  "regenerate": {
+    "message": "Gerar nova senha"
+  },
+  "copyPassword": {
+    "message": "Copiar senha"
+  },
+  "passwordLength": {
+    "message": "Tamanho da senha"
+  },
+  "decreaseLength": {
+    "message": "Diminuir tamanho"
+  },
+  "increaseLength": {
+    "message": "Aumentar tamanho"
+  },
+  "characterTypes": {
+    "message": "Tipos de caracteres"
+  },
+  "characterCounts": {
+    "message": "Quantidade de caracteres"
+  },
+  "minimumNumbers": {
+    "message": "Números ≥"
+  },
+  "minimumSymbols": {
+    "message": "Símbolos ≥"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "temporaryHistory": {
+    "message": "Histórico"
+  },
+  "clearAll": {
+    "message": "Limpar tudo"
+  },
+  "historyRetentionNotice": {
+    "message": "Os registros ficam visíveis por cerca de 5 minutos e são limpos na próxima execução da extensão e ao fim da sessão."
+  },
+  "historyConsentTitle": {
+    "message": "Ativar histórico temporário?"
+  },
+  "historyConsentBody": {
+    "message": "Ao ativar, senhas geradas ou copiadas ficam na sessão local do navegador por cerca de 5 minutos."
+  },
+  "historyConsentCancel": {
+    "message": "Agora não"
+  },
+  "historyConsentEnable": {
+    "message": "Aceitar e ativar"
+  },
+  "disableHistory": {
+    "message": "Desativar"
+  },
+  "weakLengthWarning": {
+    "message": "Use uma senha maior para uso geral"
+  },
+  "temporaryLengthWarning": {
+    "message": "Recomendado para PIN ou uso temporário"
+  },
+  "noHistory": {
+    "message": "Nenhum histórico"
+  },
+  "uppercaseLetters": {
+    "message": "Maiúsculas"
+  },
+  "lowercaseLetters": {
+    "message": "Minúsculas"
+  },
+  "numbers": {
+    "message": "Números"
+  },
+  "symbols": {
+    "message": "Símbolos"
+  },
+  "requiredCharacter": {
+    "message": "Caractere fixo"
+  },
+  "invalidRequiredCharacter": {
+    "message": "Só é permitido um caractere visível"
+  },
+  "enabled": {
+    "message": "Sim"
+  },
+  "disabled": {
+    "message": "Não"
+  },
+  "selectCharacterType": {
+    "message": "Escolha um tipo"
+  },
+  "historyFailed": {
+    "message": "Histórico indisponível"
+  },
+  "clearItem": {
+    "message": "Limpar"
+  },
+  "copied": {
+    "message": "Copiada"
+  },
+  "refreshed": {
+    "message": "Atualizada"
+  },
+  "openManagementFailed": {
+    "message": "Não foi possível abrir o gerenciamento"
+  },
+  "copyFailed": {
+    "message": "Falha ao copiar"
+  }
+}

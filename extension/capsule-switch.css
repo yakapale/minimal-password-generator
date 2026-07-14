@@ -1,0 +1,95 @@
+/*
+ * Audit Note capsule switch
+ *
+ * A self-contained on/off control. The white slider deliberately has one
+ * square edge and one rounded edge so it locks into the outer capsule.
+ */
+.an-capsule-switch {
+  --an-switch-on: #22c55e;
+  --an-switch-on-border: #86efac;
+  --an-switch-off: #ef4444;
+  --an-switch-off-border: #fca5a5;
+  --an-switch-shadow: rgba(15, 23, 42, 0.14);
+
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 112px;
+  height: 30px;
+  min-height: 30px;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--an-switch-off-border);
+  border-radius: 999px;
+  background: var(--an-switch-off);
+  color: #fff;
+  box-sizing: border-box;
+  cursor: pointer;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 900;
+  line-height: 1;
+  text-align: center;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.an-capsule-switch::after {
+  content: "";
+  pointer-events: none;
+  position: absolute;
+  z-index: 1;
+  top: 1px;
+  left: 1px;
+  width: calc(50% - 2px);
+  height: calc(100% - 2px);
+  border-radius: 999px 0 0 999px;
+  background: #fff;
+  box-shadow: 1px 0 4px var(--an-switch-shadow);
+  box-sizing: border-box;
+  transition: transform 0.2s ease, border-radius 0.2s ease, box-shadow 0.2s ease;
+}
+
+.an-capsule-switch[data-checked="true"] {
+  border-color: var(--an-switch-on-border);
+  background: var(--an-switch-on);
+}
+
+.an-capsule-switch[data-checked="true"]::after {
+  transform: translateX(calc(100% + 2px));
+  border-radius: 0 999px 999px 0;
+  box-shadow: -1px 0 4px var(--an-switch-shadow);
+}
+
+.an-capsule-switch__label {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 100%;
+  color: transparent;
+  user-select: none;
+}
+
+.an-capsule-switch[data-checked="true"] .an-capsule-switch__label--on,
+.an-capsule-switch[data-checked="false"] .an-capsule-switch__label--off {
+  color: #fff;
+}
+
+.an-capsule-switch:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.an-capsule-switch:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .an-capsule-switch,
+  .an-capsule-switch::after {
+    transition: none;
+  }
+}

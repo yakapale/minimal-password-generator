@@ -1,0 +1,131 @@
+{
+  "extensionName": {
+    "message": "Minimal Password Generator"
+  },
+  "extensionDescription": {
+    "message": "Minimal random password generator: create and copy strong passwords. No network, sign-in, or page access; custom rules included."
+  },
+  "actionTitle": {
+    "message": "Generate password"
+  },
+  "popupTitle": {
+    "message": "Password Generator"
+  },
+  "generatedPassword": {
+    "message": "Generated password"
+  },
+  "viewHistory": {
+    "message": "View temporary history"
+  },
+  "manageExtension": {
+    "message": "Manage extension"
+  },
+  "regenerate": {
+    "message": "Generate a new password"
+  },
+  "copyPassword": {
+    "message": "Copy password"
+  },
+  "passwordLength": {
+    "message": "Password length"
+  },
+  "decreaseLength": {
+    "message": "Decrease password length"
+  },
+  "increaseLength": {
+    "message": "Increase password length"
+  },
+  "characterTypes": {
+    "message": "Character types"
+  },
+  "characterCounts": {
+    "message": "Character counts"
+  },
+  "minimumNumbers": {
+    "message": "Numbers ≥"
+  },
+  "minimumSymbols": {
+    "message": "Symbols ≥"
+  },
+  "back": {
+    "message": "Back"
+  },
+  "temporaryHistory": {
+    "message": "History"
+  },
+  "clearAll": {
+    "message": "Clear all"
+  },
+  "historyRetentionNotice": {
+    "message": "Records are viewable for about 5 minutes and cleaned the next time the extension runs; they are also cleared when the session ends."
+  },
+  "historyConsentTitle": {
+    "message": "Enable temporary history?"
+  },
+  "historyConsentBody": {
+    "message": "When enabled, passwords from refresh or copy are kept in the local browser session for about 5 minutes."
+  },
+  "historyConsentCancel": {
+    "message": "Not now"
+  },
+  "historyConsentEnable": {
+    "message": "Agree & enable"
+  },
+  "disableHistory": {
+    "message": "Disable history"
+  },
+  "weakLengthWarning": {
+    "message": "Use a longer password for general use"
+  },
+  "temporaryLengthWarning": {
+    "message": "Recommended for PINs or temporary use"
+  },
+  "noHistory": {
+    "message": "No history yet"
+  },
+  "uppercaseLetters": {
+    "message": "Uppercase letters"
+  },
+  "lowercaseLetters": {
+    "message": "Lowercase letters"
+  },
+  "numbers": {
+    "message": "Numbers"
+  },
+  "symbols": {
+    "message": "Symbols"
+  },
+  "requiredCharacter": {
+    "message": "Required char."
+  },
+  "invalidRequiredCharacter": {
+    "message": "Only one visible character is allowed"
+  },
+  "enabled": {
+    "message": "On"
+  },
+  "disabled": {
+    "message": "Off"
+  },
+  "selectCharacterType": {
+    "message": "Select a type"
+  },
+  "historyFailed": {
+    "message": "History unavailable"
+  },
+  "clearItem": {
+    "message": "Clear"
+  },
+  "copied": {
+    "message": "Copied"
+  },
+  "refreshed": {
+    "message": "Refreshed"
+  },
+  "openManagementFailed": {
+    "message": "Can't open management"
+  },
+  "copyFailed": {
+    "message": "Copy failed"
+  }
+}

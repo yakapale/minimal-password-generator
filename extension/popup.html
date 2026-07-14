@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>密码生成器</title>
+  <link rel="stylesheet" href="capsule-switch.css">
+  <link rel="stylesheet" href="popup.css">
+  <script type="module" src="popup.js"></script>
+</head>
+<body>
+  <main>
+    <section id="generator-view">
+      <section class="password-card" aria-label="生成的密码" data-i18n-aria-label="generatedPassword">
+        <div class="password-actions">
+          <button id="history" class="icon-button" type="button" aria-label="查看临时历史" title="查看临时历史" data-i18n-aria-label="viewHistory" data-i18n-title="viewHistory">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5M12 7v5l3 2"/></svg>
+          </button>
+          <button id="manage" class="icon-button" type="button" aria-label="管理扩展" title="管理扩展" data-i18n-aria-label="manageExtension" data-i18n-title="manageExtension">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10m4 0h2M14 4v6M4 17h2m4 0h10M6 14v6"/></svg>
+          </button>
+          <button id="generate" class="icon-button" type="button" aria-label="重新生成密码" title="重新生成密码" data-i18n-aria-label="regenerate" data-i18n-title="regenerate">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h13m0 0-3-3m3 3-3 3M19 17H6m0 0 3 3m-3-3 3-3"/></svg>
+          </button>
+          <button id="copy" class="icon-button" type="button" aria-label="复制密码" title="复制密码" data-i18n-aria-label="copyPassword" data-i18n-title="copyPassword">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2M5 8h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"/></svg>
+          </button>
+        </div>
+        <output id="password" aria-live="polite"></output>
+        <p id="message" role="status"></p>
+      </section>
+      <section class="range-setting" aria-labelledby="length-label">
+        <div class="setting-heading"><label id="length-label" for="length" data-i18n="passwordLength">密码长度</label></div>
+        <div class="length-control">
+          <button id="length-decrease" class="step-button" type="button" aria-label="密码长度减一" data-i18n-aria-label="decreaseLength">−</button>
+          <div class="length-slider">
+            <output id="length-value" for="length">14</output>
+            <input id="length" type="range" min="4" max="32" value="14">
+          </div>
+          <button id="length-increase" class="step-button" type="button" aria-label="密码长度加一" data-i18n-aria-label="increaseLength">+</button>
+        </div>
+        <div class="range-bounds" aria-hidden="true"><span>4</span><span>32</span></div>
+        <p id="length-warning" class="length-warning" role="status"></p>
+      </section>
+      <section class="options-card" aria-label="字符类型" data-i18n-aria-label="characterTypes">
+        <div class="option-row"><code>A–Z</code><div id="uppercase-switch" class="switch-host"></div></div>
+        <div class="option-row"><code>a–z</code><div id="lowercase-switch" class="switch-host"></div></div>
+        <div class="option-row"><code>0–9</code><div id="numbers-switch" class="switch-host"></div></div>
+        <div class="option-row"><code>!@#$%*_-</code><div id="symbols-switch" class="switch-host"></div></div>
+        <div class="required-symbol-row">
+          <label for="required-symbol" data-i18n="requiredCharacter">必含字符</label>
+          <input id="required-symbol" type="text" aria-label="必含字符" data-i18n-aria-label="requiredCharacter">
+        </div>
+      </section>
+      <section class="count-settings" aria-label="字符数量" data-i18n-aria-label="characterCounts">
+        <div class="range-setting" id="number-count-setting">
+          <div class="setting-heading"><label for="number-count" data-i18n="minimumNumbers">数字至少</label><output id="number-count-value" for="number-count">2</output></div>
+          <input id="number-count" type="range" min="1" max="16" value="2">
+        </div>
+        <div class="range-setting" id="symbol-count-setting">
+          <div class="setting-heading"><label for="symbol-count" data-i18n="minimumSymbols">符号至少</label><output id="symbol-count-value" for="symbol-count">2</output></div>
+          <input id="symbol-count" type="range" min="1" max="16" value="2">
+        </div>
+      </section>
+    </section>
+
+    <section id="history-view" class="history-view" aria-labelledby="history-title" hidden>
+      <div class="history-toolbar">
+        <button id="history-back" type="button" data-i18n="back">返回</button>
+        <h1 id="history-title" data-i18n="temporaryHistory">临时历史</h1>
+        <button id="history-disable" type="button" data-i18n="disableHistory">关闭历史</button>
+      </div>
+      <p class="history-note" data-i18n="historyRetentionNotice">记录可查看约 5 分钟；到期后会在扩展下次运行时清理，会话结束时也会清除。</p>
+      <p id="history-message" class="history-message" role="status" aria-live="polite"></p>
+      <button id="history-clear-all" class="history-clear-all" type="button" data-i18n="clearAll">清除全部</button>
+      <p id="history-empty" data-i18n="noHistory">暂无历史记录</p>
+      <ol id="history-list"></ol>
+    </section>
+
+    <div id="history-consent" class="consent-backdrop" hidden>
+      <section class="consent-dialog" role="dialog" aria-modal="true" aria-labelledby="history-consent-title" aria-describedby="history-consent-body">
+        <h2 id="history-consent-title" data-i18n="historyConsentTitle">开启临时历史？</h2>
+        <p id="history-consent-body" data-i18n="historyConsentBody">开启后，点击刷新或复制时，密码将在本地浏览器会话中暂存约 5 分钟。</p>
+        <p id="history-consent-error" class="consent-error" role="status" aria-live="assertive" hidden></p>
+        <div class="consent-actions">
+          <button id="history-consent-cancel" type="button" data-i18n="historyConsentCancel">暂不开启</button>
+          <button id="history-consent-enable" type="button" data-i18n="historyConsentEnable">同意并开启</button>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
